@@ -23,6 +23,9 @@ https://www.youtube.com/watch?v=ws2uptjZwmA&list=PLZIwlOSv75K7jXcVABdIo3wyKp5NwX
 2. Connect
 
 
+### Kube-proxy
+- watching Services and EndpointSlices, programming the kernel. Three modes (ipvs-deprecated, iptables, nftables)
+iptables is fine up to a few hundred Services. Above ~1000 Services, watch your kube-proxy sync metrics. For very large clusters, evaluate nftables.
 
 
 ## What are chains in iptables?
